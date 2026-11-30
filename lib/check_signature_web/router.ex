@@ -18,6 +18,8 @@ defmodule CheckSignatureWeb.Router do
     pipe_through :browser
 
     get "/", PageController, :home
+    get "/blog", PageController, :blog
+    get "/blog/:slug", PageController, :article
   end
 
   scope "/api", CheckSignatureWeb do

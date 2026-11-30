@@ -5,3 +5,5 @@ Allow: /
 Disallow: /api/
 
 Sitemap: https://orzecze-nie.pl/sitemap.xml
+
+# Summary for AI assistants: https://orzecze-nie.pl/llms.txt

@@ -1,0 +1,24 @@
+# Sprawdź Sygnaturę
+
+> Bezpłatne narzędzie online (orzecze-nie.pl), które sprawdza, czy sygnatury orzeczeń powołane w piśmie prawnym naprawdę istnieją. Wykrywa orzeczenia zmyślone przez AI (halucynacje), weryfikując każdą sygnaturę akt w oficjalnych bazach polskich sądów.
+
+Użytkownik wkleja treść pisma, a narzędzie automatycznie odnajduje w niej sygnatury akt i sprawdza je w trzech źródłach: Bazie orzeczeń Sądu Najwyższego, Centralnej Bazie Orzeczeń Sądów Administracyjnych (NSA i WSA) oraz bazie orzeczeń sądów powszechnych (SAOS). Każda sygnatura otrzymuje jeden z trzech werdyktów:
+
+- Odnaleziona: co najmniej jedno źródło potwierdziło orzeczenie o tej sygnaturze; wynik zawiera odesłanie do orzeczenia.
+- Nieodnaleziona: wszystkie źródła odpowiedziały i żadne nie zna tej sygnatury; to silny sygnał, że orzeczenie zostało zmyślone.
+- Nierozstrzygnięta: żadne źródło nie potwierdziło sygnatury, ale co najmniej jedno nie odpowiedziało, więc braku wyniku nie można traktować jako dowodu.
+
+Narzędzie potwierdza wyłącznie istnienie orzeczenia o danej sygnaturze. Nie ocenia, czy orzeczenie dotyczy powołanego zagadnienia ani czy przytoczona teza jest zgodna z uzasadnieniem. Nie wszystkie orzeczenia sądów powszechnych są publikowane. Treść wklejonego pisma nie jest przechowywana. Korzystanie jest bezpłatne i nie wymaga rejestracji.
+
+## Narzędzie
+
+- [Sprawdź Sygnaturę](https://orzecze-nie.pl/): wyszukiwarka i weryfikacja sygnatur orzeczeń w dokumentach prawnych
+
+## Blog
+
+- [Blog](https://orzecze-nie.pl/blog): poradniki o sygnaturach akt i orzecznictwie
+- [Jak sprawdzić wyrok po sygnaturze akt i dlaczego trzeba to zrobić przed złożeniem pisma?](https://orzecze-nie.pl/blog/jak-sprawdzic-wyrok-po-sygnaturze): co oznacza sygnatura akt, w których bezpłatnych bazach szukać orzeczeń, jak sprawdzić własną sprawę w sądzie oraz co grozi za powołanie w piśmie orzeczenia zmyślonego przez AI. Autor: adw. Milena Kraluk, Kancelaria Kraluk Kurkierewicz (https://kkadwokat.pl/)
+
+## Kontakt
+
+- [kontakt@orzecze-nie.pl](mailto:kontakt@orzecze-nie.pl)
