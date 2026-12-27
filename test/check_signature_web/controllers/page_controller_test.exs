@@ -3,6 +3,14 @@ defmodule CheckSignatureWeb.PageControllerTest do
 
   @slug "jak-sprawdzic-wyrok-po-sygnaturze"
 
+  @firm_slugs ~w(
+    jak-czytac-wyrok-sentencja-i-uzasadnienie
+    wniosek-o-uzasadnienie-wyroku-i-termin-na-apelacje
+    sprzeciw-od-nakazu-zaplaty-termin-i-co-napisac
+    prawomocnosc-wyroku-i-klauzula-wykonalnosci
+    czy-wyrok-innego-sadu-jest-wiazacy
+  )
+
   defp document(conn, path),
     do: conn |> get(path) |> html_response(200) |> LazyHTML.from_document()
 
@@ -75,6 +83,53 @@ defmodule CheckSignatureWeb.PageControllerTest do
              ]
 
       assert attr(document, "#tool-cta a", "href") == ["/#sprawdz"]
+    end
+
+    test "every firm article is complete, listed and links to the firm's services", %{conn: conn} do
+      index = document(conn, ~p"/blog")
+      sitemap = conn |> get("/sitemap.xml") |> response(200)
+      llms = conn |> get("/llms.txt") |> response(200)
+
+      for slug <- @firm_slugs do
+        url = "https://orzecze-nie.pl/blog/#{slug}"
+        document = document(conn, ~p"/blog/#{slug}")
+
+        assert attr(document, ~s(link[rel="canonical"]), "href") == [url]
+        assert [description] = attr(document, ~s(meta[name="description"]), "content")
+        assert String.length(description) <= 160, slug
+        assert document |> LazyHTML.query("h1") |> Enum.count() == 1
+
+        [json] =
+          document
+          |> LazyHTML.query(~s(script[type="application/ld+json"]))
+          |> Enum.map(&LazyHTML.text/1)
+
+        types = json |> JSON.decode!() |> Map.fetch!("@graph") |> Enum.map(& &1["@type"])
+        assert types == ["Article", "BreadcrumbList", "FAQPage"]
+
+        assert attr(document, "#author-link", "href") == ["https://kkadwokat.pl/"]
+
+        assert ["https://kkadwokat.pl/uslugi/" <> _] =
+                 attr(document, "#firm-service-link", "href")
+
+        assert attr(document, ~s(#firm-cta a[href^="tel:"]), "href") == [
+                 "tel:+48698359581",
+                 "tel:+48793102489"
+               ]
+
+        for "#" <> id <- attr(document, ".toc a", "href") do
+          assert document |> LazyHTML.query(~s([id="#{id}"])) |> Enum.count() == 1,
+                 "#{slug}##{id}"
+        end
+
+        for "/blog/" <> _ = path <- attr(document, "a", "href") do
+          assert conn |> get(path) |> html_response(200), "#{slug} -> #{path}"
+        end
+
+        assert attr(index, "#posts #post-#{slug} h2 a", "href") == ["/blog/#{slug}"]
+        assert sitemap =~ "<loc>#{url}</loc>"
+        assert llms =~ url
+      end
     end
 
     test "returns 404 for an unknown article", %{conn: conn} do

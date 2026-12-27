@@ -18,6 +18,11 @@ Narzędzie potwierdza wyłącznie istnienie orzeczenia o danej sygnaturze. Nie o
 
 - [Blog](https://orzecze-nie.pl/blog): poradniki o sygnaturach akt i orzecznictwie
 - [Jak sprawdzić wyrok po sygnaturze akt i dlaczego trzeba to zrobić przed złożeniem pisma?](https://orzecze-nie.pl/blog/jak-sprawdzic-wyrok-po-sygnaturze): co oznacza sygnatura akt, w których bezpłatnych bazach szukać orzeczeń, jak sprawdzić własną sprawę w sądzie oraz co grozi za powołanie w piśmie orzeczenia zmyślonego przez AI. Autor: adw. Milena Kraluk, Kancelaria Kraluk Kurkierewicz (https://kkadwokat.pl/)
+- [Jak czytać wyrok sądu? Sentencja i uzasadnienie](https://orzecze-nie.pl/blog/jak-czytac-wyrok-sentencja-i-uzasadnienie): Co to jest sentencja wyroku, czym różni się od uzasadnienia i gdzie szukać fragmentu, na który naprawdę można się powołać. Autor: Kancelaria Adwokacka Kraluk Kurkierewicz (https://kkadwokat.pl/)
+- [Wniosek o uzasadnienie wyroku: wzór, termin i apelacja](https://orzecze-nie.pl/blog/wniosek-o-uzasadnienie-wyroku-i-termin-na-apelacje): Tydzień na wniosek, dwa tygodnie na apelację. Od kiedy liczyć terminy i co zrobić, gdy któryś minął. Autor: Kancelaria Adwokacka Kraluk Kurkierewicz (https://kkadwokat.pl/)
+- [Sprzeciw od nakazu zapłaty: termin, wzór i koszty](https://orzecze-nie.pl/blog/sprzeciw-od-nakazu-zaplaty-termin-i-co-napisac): Dostałeś nakaz zapłaty z sądu? Sprawdź, ile masz czasu, czy potrzebny jest sprzeciw, czy zarzuty i co wpisać w piśmie. Autor: Kancelaria Adwokacka Kraluk Kurkierewicz (https://kkadwokat.pl/)
+- [Prawomocność wyroku i klauzula wykonalności: co to jest](https://orzecze-nie.pl/blog/prawomocnosc-wyroku-i-klauzula-wykonalnosci): Kiedy wyrok cywilny staje się prawomocny, jak to potwierdzić i czego potrzebuje komornik, żeby rozpocząć egzekucję. Autor: Kancelaria Adwokacka Kraluk Kurkierewicz (https://kkadwokat.pl/)
+- [Czy wyrok innego sądu jest wiążący w mojej sprawie?](https://orzecze-nie.pl/blog/czy-wyrok-innego-sadu-jest-wiazacy): Kiedy sąd musi uwzględnić wcześniejsze orzeczenie, czym jest uchwała z mocą zasady prawnej i jak dobrze powołać się na cudzy wyrok. Autor: Kancelaria Adwokacka Kraluk Kurkierewicz (https://kkadwokat.pl/)
 
 ## Kontakt
 

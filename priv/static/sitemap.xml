@@ -7,13 +7,43 @@
   </url>
   <url>
     <loc>https://orzecze-nie.pl/blog</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://orzecze-nie.pl/blog/jak-sprawdzic-wyrok-po-sygnaturze</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://orzecze-nie.pl/blog/jak-czytac-wyrok-sentencja-i-uzasadnienie</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://orzecze-nie.pl/blog/wniosek-o-uzasadnienie-wyroku-i-termin-na-apelacje</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://orzecze-nie.pl/blog/sprzeciw-od-nakazu-zaplaty-termin-i-co-napisac</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://orzecze-nie.pl/blog/prawomocnosc-wyroku-i-klauzula-wykonalnosci</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://orzecze-nie.pl/blog/czy-wyrok-innego-sadu-jest-wiazacy</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
